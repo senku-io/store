@@ -1,6 +1,6 @@
 {
-    "version": 13,
-    "generated_at": "2026-12-13T12:21:58.431Z",
+    "version": 14,
+    "generated_at": "2026-12-20T04:10:14.711Z",
     "nodes": {
         "tier0-charcoal": {
             "path": "recipes/tier0/charcoal.md",
